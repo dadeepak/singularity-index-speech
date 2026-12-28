@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23",
+ "checked": "2026-12-28",
  "window_days": 35,
  "findings": [
   {
@@ -53,7 +53,7 @@
    "title": "The parts are fast. The conversation is not.",
    "facts": [
     "Across five publishers, the typical agent takes 1.1 to 2.1 seconds to answer.",
-    "Hearing and speaking take 99 to 360 milliseconds each on independent tests. The rest is thinking, looking things up and judging when the caller has finished."
+    "Hearing and speaking take 105 to 360 milliseconds each on independent tests. The rest is thinking, looking things up and judging when the caller has finished."
    ],
    "advice": [
     "Tune the language model, its systems and the turn-taking before you buy a faster voice."
@@ -87,7 +87,7 @@
    "facts": [
     "The Americas account for 86% of the downloads of voice agent toolkits for Python.",
     "In Asia Pacific, downloads of text to speech reached 9.6 times last year’s level and speech to text 7.9 times. Without Singapore, whose cloud hubs serve many countries, voice downloads there still reached 6.3 times.",
-    "For every ten million speakers, Hugging Face has 503 speech models for Italian and 56 for Hindi."
+    "For every ten million speakers, Hugging Face has 521 speech models for Italian and 58 for Hindi."
    ],
    "advice": [
     "Read your own region before you choose a language, a price or a launch market."
@@ -104,19 +104,19 @@
    "In November 2026, the Americas downloaded Python voice packages 55.5 million times, 75% of the world total.",
    "Over a year, speech to text grew fastest, to 8.0 times the earlier level, and voice agent toolkits slowest, to 5.1 times.",
    "The United States accounts for 95% of it, though its cloud hubs also serve other countries.",
-   "Among its larger languages, Spanish is the least served, with 82 public speech models for every ten million speakers."
+   "Among its larger languages, Spanish is the least served, with 85 public speech models for every ten million speakers."
   ],
   "emea": [
    "In November 2026, Europe, the Middle East and Africa downloaded Python voice packages 9 million times, 12% of the world total.",
    "Over a year, speech to text grew fastest, to 7.0 times the earlier level, and text to speech slowest, to 2.8 times.",
    "Germany accounts for 23% of it, though its cloud hubs also serve other countries.",
-   "Among its larger languages, Swahili is the least served, with 76 public speech models for every ten million speakers."
+   "Among its larger languages, Swahili is the least served, with 78 public speech models for every ten million speakers."
   ],
   "apac": [
    "In November 2026, Asia Pacific downloaded Python voice packages 9.9 million times, 13% of the world total.",
    "Over a year, text to speech grew fastest, to 9.6 times the earlier level, and voice agent toolkits slowest, to 2.0 times.",
    "Singapore accounts for 31% of it, though its cloud hubs also serve other countries.",
-   "Among its larger languages, Urdu is the least served, with 42 public speech models for every ten million speakers."
+   "Among its larger languages, Urdu is the least served, with 43 public speech models for every ten million speakers."
   ],
   "anz": [
    "In November 2026, Australia and New Zealand downloaded Python voice packages 312,600 times, under 1% of the world total.",
@@ -127,28 +127,53 @@
    "In November 2026, the Middle East and North Africa downloaded Python voice packages 583,300 times, under 1% of the world total.",
    "Over a year, speech to text grew fastest, to 8.4 times the earlier level, and voice agent toolkits slowest, to 1.6 times.",
    "Israel accounts for 17% of it.",
-   "Among its larger languages, Arabic is the least served, with 83 public speech models for every ten million speakers."
+   "Among its larger languages, Arabic is the least served, with 85 public speech models for every ten million speakers."
   ],
   "amet": [
    "In November 2026, Africa, the Middle East and Turkey downloaded Python voice packages 998,800 times, 1% of the world total.",
    "Over a year, speech to text grew fastest, to 8.8 times the earlier level, and voice agent toolkits slowest, to 1.2 times.",
    "Türkiye accounts for 24% of it.",
-   "Among its larger languages, Swahili is the least served, with 76 public speech models for every ten million speakers."
+   "Among its larger languages, Swahili is the least served, with 78 public speech models for every ten million speakers."
   ],
   "apma": [
    "In November 2026, Asia Pacific, the Middle East and Africa downloaded Python voice packages 10.9 million times, 15% of the world total.",
    "Over a year, text to speech grew fastest, to 9.2 times the earlier level, and voice agent toolkits slowest, to 1.9 times.",
    "Singapore accounts for 28% of it, though its cloud hubs also serve other countries.",
-   "Among its larger languages, Urdu is the least served, with 42 public speech models for every ten million speakers."
+   "Among its larger languages, Urdu is the least served, with 43 public speech models for every ten million speakers."
   ],
   "row": [
    "In November 2026, the rest of the world downloaded Python voice packages 3 million times, 4% of the world total.",
    "Over a year, speech to text grew fastest, to 10.2 times the earlier level, and voice agent toolkits slowest, to 1.6 times.",
    "Brazil accounts for 40% of it.",
-   "Among its larger languages, Swahili is the least served, with 76 public speech models for every ten million speakers."
+   "Among its larger languages, Swahili is the least served, with 78 public speech models for every ten million speakers."
   ]
  },
- "benchmark_changes": [],
+ "benchmark_changes": [
+  {
+   "id": "coval-tts-ttfa",
+   "title": "Time to first audio, live",
+   "platform": "Coval",
+   "changes": [
+    "Palabra TTS V1 still leads, now 32.3 ms, was 31.8 ms."
+   ]
+  },
+  {
+   "id": "coval-stt-ttfs",
+   "title": "Time to final segment, live",
+   "platform": "Coval",
+   "changes": [
+    "Saidwire EN 2026 10 30 still leads, now 5.3 ms, was 5.2 ms."
+   ]
+  },
+  {
+   "id": "coval-s2s-v2v",
+   "title": "Voice-to-voice delay, live",
+   "platform": "Coval",
+   "changes": [
+    "Prism still leads, now 455.6 ms, was 640 ms."
+   ]
+  }
+ ],
  "murf_changes": [],
  "murf": [
   {
@@ -239,7 +264,7 @@
    "rank": 10,
    "joint": false,
    "of": 32,
-   "value": "98.4 ms"
+   "value": "99.3 ms"
   },
   {
    "id": "coval-tts-wer",
@@ -583,7 +608,7 @@
    "platform": "Cekura",
    "leader": "ElevenLabs Agents (cascade)",
    "value": "72.06%",
-   "as_of": "2026-12-10"
+   "as_of": "2026-12-24"
   },
   {
    "id": "cekura-turn",
@@ -622,8 +647,8 @@
    "title": "Time to first audio, live",
    "platform": "Coval",
    "leader": "Palabra TTS V1",
-   "value": "31.8 ms",
-   "as_of": "2026-12-23"
+   "value": "32.3 ms",
+   "as_of": "2026-12-28"
   },
   {
    "id": "coval-tts-wer",
@@ -631,7 +656,7 @@
    "platform": "Coval",
    "leader": "Drama 3 Preview US East",
    "value": "1.263%",
-   "as_of": "2026-12-23"
+   "as_of": "2026-12-28"
   },
   {
    "id": "coval-stt-wer",
@@ -639,23 +664,23 @@
    "platform": "Coval",
    "leader": "Scribe Pro V2.1",
    "value": "1.165%",
-   "as_of": "2026-12-23"
+   "as_of": "2026-12-28"
   },
   {
    "id": "coval-stt-ttfs",
    "title": "Time to final segment, live",
    "platform": "Coval",
    "leader": "Saidwire EN 2026 10 30",
-   "value": "5.2 ms",
-   "as_of": "2026-12-23"
+   "value": "5.3 ms",
+   "as_of": "2026-12-28"
   },
   {
    "id": "coval-s2s-v2v",
    "title": "Voice-to-voice delay, live",
    "platform": "Coval",
    "leader": "Prism",
-   "value": "640 ms",
-   "as_of": "2026-12-23"
+   "value": "455.6 ms",
+   "as_of": "2026-12-28"
   },
   {
    "id": "voi-stt-hindi",
@@ -663,7 +688,7 @@
    "platform": "Voice of India",
    "leader": "Finch-1",
    "value": "3.557%",
-   "as_of": "2026-12-23"
+   "as_of": "2026-12-28"
   },
   {
    "id": "voi-stt-bengali",
@@ -671,7 +696,7 @@
    "platform": "Voice of India",
    "leader": "Finch-1",
    "value": "5.939%",
-   "as_of": "2026-12-23"
+   "as_of": "2026-12-28"
   },
   {
    "id": "voi-stt-marathi",
@@ -679,7 +704,7 @@
    "platform": "Voice of India",
    "leader": "Finch-1",
    "value": "7.691%",
-   "as_of": "2026-12-23"
+   "as_of": "2026-12-28"
   },
   {
    "id": "voi-stt-tamil",
@@ -687,7 +712,7 @@
    "platform": "Voice of India",
    "leader": "Finch-1",
    "value": "11.58%",
-   "as_of": "2026-12-23"
+   "as_of": "2026-12-28"
   },
   {
    "id": "voi-stt-telugu",
@@ -695,7 +720,7 @@
    "platform": "Voice of India",
    "leader": "Finch-1",
    "value": "15.12%",
-   "as_of": "2026-12-23"
+   "as_of": "2026-12-28"
   },
   {
    "id": "voi-stt-gujarati",
@@ -703,7 +728,7 @@
    "platform": "Voice of India",
    "leader": "Finch-1",
    "value": "11.13%",
-   "as_of": "2026-12-23"
+   "as_of": "2026-12-28"
   },
   {
    "id": "voi-stt-kannada",
@@ -711,7 +736,7 @@
    "platform": "Voice of India",
    "leader": "Finch-1",
    "value": "10.02%",
-   "as_of": "2026-12-23"
+   "as_of": "2026-12-28"
   },
   {
    "id": "voi-stt-malayalam",
@@ -719,7 +744,7 @@
    "platform": "Voice of India",
    "leader": "Finch-1",
    "value": "14.7%",
-   "as_of": "2026-12-23"
+   "as_of": "2026-12-28"
   },
   {
    "id": "voi-stt-punjabi",
@@ -727,7 +752,7 @@
    "platform": "Voice of India",
    "leader": "Finch-1",
    "value": "10.35%",
-   "as_of": "2026-12-23"
+   "as_of": "2026-12-28"
   },
   {
    "id": "voi-stt-odia",
@@ -735,7 +760,7 @@
    "platform": "Voice of India",
    "leader": "Finch-1",
    "value": "13.9%",
-   "as_of": "2026-12-23"
+   "as_of": "2026-12-28"
   },
   {
    "id": "voi-stt-assamese",
@@ -743,7 +768,7 @@
    "platform": "Voice of India",
    "leader": "Finch-1",
    "value": "10.13%",
-   "as_of": "2026-12-23"
+   "as_of": "2026-12-28"
   },
   {
    "id": "voi-stt-urdu",
@@ -751,7 +776,7 @@
    "platform": "Voice of India",
    "leader": "Realtime Transcription API",
    "value": "16.52%",
-   "as_of": "2026-12-23"
+   "as_of": "2026-12-28"
   },
   {
    "id": "voi-stt-bhojpuri",
@@ -759,7 +784,7 @@
    "platform": "Voice of India",
    "leader": "Finch-1",
    "value": "18.28%",
-   "as_of": "2026-12-23"
+   "as_of": "2026-12-28"
   },
   {
    "id": "voi-stt-chhattisgarhi",
@@ -767,7 +792,7 @@
    "platform": "Voice of India",
    "leader": "Finch-1",
    "value": "15.26%",
-   "as_of": "2026-12-23"
+   "as_of": "2026-12-28"
   },
   {
    "id": "voi-tts-arena",
@@ -799,7 +824,7 @@
    "platform": "Open ASR Leaderboard",
    "leader": "yoob-asr-pro-v1",
    "value": "4.47%",
-   "as_of": "2026-12-22"
+   "as_of": "2026-12-23"
   },
   {
    "id": "voicebench",
@@ -954,8 +979,8 @@
    "title": "New TTS models on Hugging Face",
    "platform": "Hugging Face Hub",
    "period": "2026-11",
-   "value": 3033,
-   "ratio": 31.59,
+   "value": 3021,
+   "ratio": 31.47,
    "unit": "repositories"
   },
   {
@@ -972,8 +997,8 @@
    "title": "New audio-to-audio models on Hugging Face",
    "platform": "Hugging Face Hub",
    "period": "2026-11",
-   "value": 283,
-   "ratio": 28.3,
+   "value": 284,
+   "ratio": 25.82,
    "unit": "repositories"
   },
   {
@@ -1004,5 +1029,9 @@
    "unit": "downloads"
   }
  ],
- "stale": {}
+ "stale": {
+  "pipecat-tts": "git query failed for pipecat-ai/pipecat",
+  "pipecat-stt": "git query failed for pipecat-ai/pipecat",
+  "vamos-billing": "IndexError"
+ }
 }
